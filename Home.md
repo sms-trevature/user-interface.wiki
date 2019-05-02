@@ -10,7 +10,7 @@ For a guide on how to get started with this application, please check out our [O
 ### Manage
 * View All - Shows a table of all the user and there privileges if you are an Admin. Else this shouldn't be there
 
-### Interview
+### [Interviews](https://github.com/sms-trevature/user-interface/wiki/Interviews)
 * View All Interview - Shows a list of Interviews and who they are assigned to and whether or not they have been completed or not
 * Create Interview - Currently broken, But should allow us to create and schedule an interview
 * Associate Feedback Form - Allows the associate to display their feed back about how their staging and interviews were handled
