@@ -25,3 +25,8 @@ conjunction. This is for all survey question conjunctions.
 
 ## Future Iterations
 There could be better optimizations to the existing code.
+
+## Technologies
+You will need Bootstrap to get the proper visuals for this component.
+
+# S
