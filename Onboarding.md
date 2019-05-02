@@ -69,14 +69,6 @@
 * Kevin Fite
 * Jeremiah Ziaty
 
-## Description
-The Survey Service is part of a larger service, the Staging Management Service (SMS). 
-
-## Technologies Used
-* Angular 7 for the client side
-* Java & Spring Boot for the server side
-* PostgreSQL for the database
-
 ## See the Code
 * https://github.com/sms-trevature/SurveyService
 * https://github.com/sms-trevature/InterviewService
