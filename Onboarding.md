@@ -26,49 +26,6 @@
 * The password for this account found in the postgres database is Password1! with the capitol "P"
 * You will notice several tabs at the top of the screen. Survey, Manage, Interview, Reports as well as an email display of the current user where we will logout
 
-### Survey
-* View All - Should see a table with clickable rows that bring up the assign page(where we assign the surveys) and data and status buttons that bring modals displaying the graphs and data.
-* Assign - Will say no surveys assign in a table if empty if not it will contain a clickable survey that will allow the user to fill out the survey
-* Create  - Allows us to completely customize a survey (make sure to make it a template so we can reuse that survey)
-* Template - Shows a list of all the current templates that we can create and ready up to be assigned to users
-
-### Manage
-* View All - Shows a table of all the user and there privileges if you are an Admin. Else this shouldn't be there
-
-### Interview
-* View All Interview - Shows a list of Interviews and who they are assigned to and whether or not they have been completed or not
-* Create Interview - Currently broken, But should allow us to create and schedule an interview
-* Associate Feedback Form - Allows the associate to display their feed back about how their staging and interviews were handled
-
-### Reports
-* 24 Hour Notice - Shows a table of the reports and the data that comes with it
-* Received Job Description - Shows a table of Users who have been given a job
-* Associate Interview Count - Shows a table of all the associates and how many interviews they have 
-* Feedback Requested - Shows a table of where the associate is gone and whether they have filled out their survey
-
-### Current User Email
-* Edit Profile - Edit the current users profile currently needs optimization
-* Logout - Returns us to the login and invalidates the session
-
-## Group Members
-* Yindi Zheng (Scrum master)
-* Robert Connell (Scrum master)
-* Giovanni Gonzalez (Scrum master)
-* Jordan Mobley (Team lead)
-* Stephon Montgomery (Team lead)
-* Yannier Gomez (Team lead)
-* Javier Mexicano
-* Xiandra Desquitado
-* Jordan Ponder
-* Colton Stamey
-* La'Keyera Harris
-* Debbie Biteye
-* Kevin Fite
-* David Myers
-* Colton Stamey
-* Kevin Fite
-* Jeremiah Ziaty
-
 ## See the Code
 * https://github.com/sms-trevature/SurveyService
 * https://github.com/sms-trevature/InterviewService
