@@ -1,4 +1,4 @@
-#Survey-Creator Component
+# Survey-Creator Component
 ## Purpose
 The Survey-Creator Component is utilized to provide an easily navigatable survey creator.
 This is mainly utilized to create custom survey templates.
