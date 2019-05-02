@@ -1,6 +1,6 @@
-***Front End Components***..
+***Front End Components***
 **Survey Service**                                                            
-  Components Used:                                    
+  The following components were used on the Angular side (front-end) of the component:                                    
   assign-survey                                                         
   survey-creator                                                             
   survey-data                                               
