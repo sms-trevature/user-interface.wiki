@@ -18,3 +18,6 @@ Cognito was our way to authenticated security tokens. This makes it so that if a
 
 ### Postgres
 Postgres is what was used to manipulate our database. By using CRUD methods, we were able to create tables, specify columns, delete information if needed, and insert some initial values. We were able to achieve the manipulation of our data by using scripts. All of our information including all users, interviews and surveys are stored within our database.
+
+### Postman
+We used Postman in order to test all of our endpoints. We shared a cognito file that tested out authenticated tokens, the search user by group method, add user to group as well as a few other methods. Postman was a easy way to tell if we were getting any status code errors without opening up the actual application.  
