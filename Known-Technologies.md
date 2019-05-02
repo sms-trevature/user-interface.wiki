@@ -1,11 +1,11 @@
 ### Zuul 
-Zuul served as our API Gateway for our Staging Management System. For each client request that comes in, Zuul will delegate each to our microservices. Zuul acts as a reverse proxy and therefore when one user, or computer accesses our application, Zuul will delegate our requests to multiple services. In our case we have our user, interview and survey service.
+Zuul served as our API Gateway for our Staging Management System. For each client request that comes in, Zuul will delegate each to our microservices. Zuul acts as a reverse proxy and therefore when one user, or computer accesses our application, Zuul will distribute our requests to multiple services. In our case we have a user, interview and survey service.
 
 ### Eureka
 Eureka acts as our Service Registry. This allows our microservices to register themselves so that others can discover them. Eureka has an individual heartbeat for each service to make sure that they are healthy. The heartbeats also ensure that the services are still up and running. 
 
 ### Ng Bootstrap
-Bootstrap allowed us to achieve the desired aesthetic of our application. By implementing bootstrap, we were easily able to import ready-to-use modals, input fields, buttons amongst other components. 
+Bootstrap allowed us to achieve the desired aesthetic of our application. By implementing bootstrap, we were easily able to import ready-to-use modals, input fields and buttons amongst other components. 
 
 ### Angular 7
 Our entire front end was built upon Angular. Specifically with Angular, we used HTML, SCSS and Typescript. Our styling was done with SCSS. The functionality of our DOM was done with Typescript and we were able to display our data with HTML. Within Angular we had components which each served a separate functionality. Using router links, we were able to able a single page application allowing for a smooth and faster website. 
