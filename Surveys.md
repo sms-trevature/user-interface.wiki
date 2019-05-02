@@ -13,3 +13,15 @@ moving the client to another component after the survey has been created.
 
 ## Technologies
 You will need Bootstrap to get the proper visuals for the component.
+
+# Survey-Grid Component (Template)
+## Purpose
+This component is designed to view all the survey templates.  This will also generate the survey from
+the existing templates.
+
+## Issues
+Whenever you want to regenerate a survey from the template you need to also push the survey question
+conjunction. This is for all survey question conjunctions.
+
+## Future Iterations
+There could be better optimizations to the existing code.
