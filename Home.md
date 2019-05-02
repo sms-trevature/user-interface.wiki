@@ -27,12 +27,12 @@ For a guide on how to get started with this application, please check out our [O
 * Login - Allows the user to login as well as reset their password
 
 ## Group Members
-* Yindi Zheng (Scrum master)
-* Robert Connell (Scrum master)
-* Giovanni Gonzalez (Scrum master)
-* Jordan Mobley (Team lead)
-* Stephon Montgomery (Team lead)
-* Yannier Gomez (Team lead)
+* Yindi Zheng (Scrum Master)
+* Robert Connell (Scrum Master)
+* Giovanni Gonzalez (Scrum Master)
+* Jordan Mobley (Team Lead)
+* Stephon Montgomery (Team Lead)
+* Yannier Gomez (Team Lead)
 * Javier Mexicano
 * Xiandra Desquitado
 * Jordan Ponder
