@@ -21,3 +21,6 @@ Postgres is what was used to manipulate our database. By using CRUD methods, we 
 
 ### Postman
 We used Postman in order to test all of our endpoints. We shared a cognito file that tested out authenticated tokens, the search user by group method, add user to group as well as a few other methods. Postman was a easy way to tell if we were getting any status code errors without opening up the actual application.  
+
+### JUnit
+JUnit was used sporadically throughout our business logic. Several methods were tested using JUnit which would simply return a green color for success or a red for a failure. If the color red is returned then we are given detail as to what method went wrong and how many failures we got. 
