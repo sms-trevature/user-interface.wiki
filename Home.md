@@ -1,7 +1,7 @@
 # Welcome to The Staging Management System!
 For a guide on how to get started with this application, please check out our [Onboarding](https://github.com/sms-trevature/user-interface/wiki/Onboarding) page.
 
-### Survey
+### [Surveys](https://github.com/sms-trevature/user-interface/wiki/Surveys)
 * View All - Should see a table with clickable rows that bring up the assign page(where we assign the surveys) and data and status buttons that bring modals displaying the graphs and data.
 * Assign - Will say no surveys assign in a table if empty if not it will contain a clickable survey that will allow the user to fill out the survey
 * Create  - Allows us to completely customize a survey (make sure to make it a template so we can reuse that survey)
@@ -15,15 +15,16 @@ For a guide on how to get started with this application, please check out our [O
 * Create Interview - Currently broken, But should allow us to create and schedule an interview
 * Associate Feedback Form - Allows the associate to display their feed back about how their staging and interviews were handled
 
-### Reports
+### [Reports](https://github.com/sms-trevature/user-interface/wiki/Reports)
 * 24 Hour Notice - Shows a table of the reports and the data that comes with it
 * Received Job Description - Shows a table of Users who have been given a job
 * Associate Interview Count - Shows a table of all the associates and how many interviews they have 
 * Feedback Requested - Shows a table of where the associate is gone and whether they have filled out their survey
 
-### Current User Email
+### [User](https://github.com/sms-trevature/user-interface/wiki/Users)
 * Edit Profile - Edit the current users profile currently needs optimization
 * Logout - Returns us to the login and invalidates the session
+* Login - Allows the user to login as well as reset their password
 
 ## Group Members
 * Yindi Zheng (Scrum master)
