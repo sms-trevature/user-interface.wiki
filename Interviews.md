@@ -33,7 +33,7 @@ The purpose of this component is to show the interview list for the current user
 * Issues were minimal since it was built using the Interview List component which also had little issues. 
 
 ## Future Iterations
-Same as Interview List.
+Should make plans to implement that paginated feature if desired. 
 
 
 
