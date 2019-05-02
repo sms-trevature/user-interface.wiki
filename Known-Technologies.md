@@ -14,7 +14,7 @@ Our entire front end was built upon Angular. Specifically with Angular, we used 
 The middle end of our application was done in Spring Boot. The application that was handed to us already included Spring Boot and so we didn't touch this side as much. But what Spring allowed us to achieve was enabling our microservice components as well as add any business logic. Whenever we have a client request to recieve any information that is stored in the database, Spring was the physical connection to both. Our methods within Spring handled the requests and sent it off to our database to retrieve the information. 
 
 ### Cognito
-Cognito was our authenticated security tokens.
+Cognito was our way to authenticated security tokens. This makes it so that if a user logs in and then logs out, no other user is allowed to go into that user's session. Whenever a user tries to hit the backspace button after another user logs out, it won't allow that user to see the previous user's information. Also if a user tries to enter a component within our application by typing out the URI, it will simply redirect them back to the login page.
 
 ### Postgres
 Postgres is what was used to manipulate our database. By using CRUD methods, we were able to create tables, specify columns, delete information if needed, and insert some initial values. We were able to achieve the manipulation of our data by using scripts. 
