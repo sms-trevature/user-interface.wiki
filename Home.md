@@ -7,7 +7,7 @@ For a guide on how to get started with this application, please check out our [O
 * Create  - Allows us to completely customize a survey (make sure to make it a template so we can reuse that survey)
 * Template - Shows a list of all the current templates that we can create and ready up to be assigned to users
 
-### Manage
+### [Manage](https://github.com/sms-trevature/user-interface/wiki/Manage)
 * View All - Shows a table of all the user and there privileges if you are an Admin. Else this shouldn't be there
 
 ### [Interviews](https://github.com/sms-trevature/user-interface/wiki/Interviews)
