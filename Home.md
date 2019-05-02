@@ -26,6 +26,12 @@ For a guide on how to get started with this application, please check out our [O
 * Logout - Returns us to the login and invalidates the session
 * Login - Allows the user to login as well as reset their password
 
+### [Technologies Used](https://github.com/sms-trevature/user-interface/wiki/Technologies-Used)
+
+### [Database Information](https://github.com/sms-trevature/user-interface/wiki/Database)
+
+### [Testing and Coverage](https://github.com/sms-trevature/user-interface/wiki/Testing-and-Coverage)
+
 ## Group Members
 * Yindi Zheng (Scrum Master)
 * Robert Connell (Scrum Master)
