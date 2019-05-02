@@ -1,1 +1,1 @@
-Welcome to the user-interface wiki!
+# Welcome to the Staging Management System!
