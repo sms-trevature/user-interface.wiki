@@ -27,12 +27,16 @@ For a guide on how to get started with this application, please check out our [O
 * Login - Allows the user to login as well as reset their password
 
 ### [Technologies Used](https://github.com/sms-trevature/user-interface/wiki/Technologies-Used)
+* Here a is a list of technologies used throughout the application
 
 ### [Architecture](https://github.com/sms-trevature/user-interface/wiki/Architecture)
+* The flow of our application and how classes and components interact with one another
 
 ### [Database Information](https://github.com/sms-trevature/user-interface/wiki/Database)
+* A detailed explanation of the multiple schemas in our database
 
 ### [Testing and Coverage](https://github.com/sms-trevature/user-interface/wiki/Testing-and-Coverage)
+* A summary of testing done for each microservice
 
 ## Group Members
 * Yindi Zheng (Scrum Master)
