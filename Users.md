@@ -23,6 +23,6 @@ The purpose of this component is to be able to modify user information when the 
 ## Issues
 * The component was not utilized because it is dependent on add associate functionality. Once add associate functionality is fully functional and sends the associate a tempory email then the registration component can be implemented. 
 
-## Future Iteration
+## Future Iterations
 The registration component should be implemented. The component should be a modal that pops up and gives the user the option to opt out of registering their information immediately. 
 
