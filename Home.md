@@ -28,6 +28,8 @@ For a guide on how to get started with this application, please check out our [O
 
 ### [Technologies Used](https://github.com/sms-trevature/user-interface/wiki/Technologies-Used)
 
+### [Architecture](https://github.com/sms-trevature/user-interface/wiki/Architecture)
+
 ### [Database Information](https://github.com/sms-trevature/user-interface/wiki/Database)
 
 ### [Testing and Coverage](https://github.com/sms-trevature/user-interface/wiki/Testing-and-Coverage)
