@@ -33,7 +33,7 @@ same issues as listed above. Filter by true/false based on whether they got a jo
 We were supposed to have visual data and to show that data we were supposed to use ngCharts which is something you need to install in angular using the node package manager. Using this, we needed to create a pie chart that displayed how many associates needed to submit feedback and those who did not. 
 
 # Issues For All Three Components 
-We had issues trying to handle null requests from the database. If you look in the HTML files, 
+We had issues trying to handle null requests from the database. If you look in the HTML files, you'll see an *ngIf statement that kind of handles the null statements and if it is null, it will display N/A and not make the application crash. Ideally I would want it to show false if it was null.
 
 # Future Iterations For All Three Components
 Create a custom pipe that changes the display of the true/false value on the tables to Yes/No values.
