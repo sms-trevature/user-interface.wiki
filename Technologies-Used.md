@@ -17,7 +17,7 @@ Imports a calendar feature. When scheduling a interview, we can select a date. A
 The Ng Http Loader provides an HTTP Interceptor, and some spinner components. This is used in our application whenever data is being loaded and there is a load bar animation on the screen.
 
 ## Angular 7
-Our entire front end was built upon Angular. Specifically with Angular, we used HTML, SCSS and Typescript. Our styling was done with SCSS. The functionality of our DOM was done with Typescript and we were able to display our data with HTML. Within Angular we had components which each served a separate functionality. Using router links, we were able to able a single page application allowing for a smooth and faster website. 
+Our entire front end was built upon the Angular framework. Specifically with Angular, we used HTML, SCSS and Typescript. Our styling was done with SCSS. The functionality of our DOM was done with Typescript and we were able to display our data with HTML. Within Angular we had components which each served a separate functionality. Using router links, we were able to able a single page application allowing for a smooth and faster website. 
 
 ## Spring Framework
 The middle end of our application was done in Spring Boot. The application that was handed to us already included Spring Boot and so we didn't touch this side as much. But what Spring allowed us to achieve was enabling our microservice components as well as add any business logic. Whenever we have a client request to receive any information that is stored in the database, Spring was the physical connection to both. Our methods within Spring handled the requests and sent it off to our database to retrieve the information. 
@@ -35,4 +35,4 @@ We used Postman in order to test all of our endpoints. We shared a cognito file 
 JUnit was used sporadically throughout our business logic. Several methods were tested using JUnit which would simply return a green color for success or a red for a failure. If the color red is returned then we are given detail as to what method went wrong and how many failures we got. 
 
 ## Mockito
-Insert Mockito info here plz
+Mockito is a mocking framework that allows us to test our methods. We can split up the data the test returns by blocks of code, lines, methods, and classes. Mockito gives us back a percent of how successful we were so we are able to fine tune exactly where our code breaks and where it is working.
