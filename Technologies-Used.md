@@ -7,6 +7,15 @@ Eureka acts as our Service Registry. This allows our microservices to register t
 ## Ng Bootstrap
 Bootstrap allowed us to achieve the desired aesthetic of our application. By implementing bootstrap, we were easily able to import ready-to-use modals, input fields and buttons amongst other components. 
 
+## Ng Charts
+Easily allows us to import multiple graphs such as pie charts, bar graphs, line graphs, as well as other charts and graphs. We use this to show survey results as well as any interview feedback we may have.
+
+## Ng Calendars 
+Imports a calendar feature. When scheduling a interview, we can select a date. Also we use the ng calendar feature when selecting a start and end date for our cohorts.
+
+## Ng Http Loader
+The Ng Http Loader provides an HTTP Interceptor, and some spinner components. This is used in our application whenever data is being loaded and there is a load bar animation on the screen.
+
 ## Angular 7
 Our entire front end was built upon Angular. Specifically with Angular, we used HTML, SCSS and Typescript. Our styling was done with SCSS. The functionality of our DOM was done with Typescript and we were able to display our data with HTML. Within Angular we had components which each served a separate functionality. Using router links, we were able to able a single page application allowing for a smooth and faster website. 
 
@@ -24,3 +33,6 @@ We used Postman in order to test all of our endpoints. We shared a cognito file 
 
 ## JUnit
 JUnit was used sporadically throughout our business logic. Several methods were tested using JUnit which would simply return a green color for success or a red for a failure. If the color red is returned then we are given detail as to what method went wrong and how many failures we got. 
+
+## Mockito
+Insert Mockito info here plz
