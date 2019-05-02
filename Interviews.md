@@ -1,41 +1,37 @@
-# Day Notice Report Component
+# Interview List Component
 ## Purpose
-The purpose of this component is to retrieve all of the associates who received at least 24 hour notice before their interview and display it on the application. 
+The purpose of this component is to display all of the interviews on the application. 
 
 ## Issues 
-No specific issues came about while writing the code for this component. A little research was required on how to perform filters. No current issues with the implementation. 
+No specific issues came about while writing the code for this component. 
 
 ## Future Iterations
-We were supposed to have visual data and to show that data we were supposed to use ngCharts which is something you need to install in angular using the node package manager. Using this, we needed to create a pie chart that displayed how many associates got at least 24 hours of a notice before their interview and how many did not. 
-
-## Technologies 
-you will need to install ngCharts in order to use that functionality in angular.
+Should make plans to implement that paginated feature if desired. 
 
 
-# Feedback Report Component
+
+# New Interview Component
 ## Purpose
-The purpose of this component is to retrieve all of the associates whom the staging manager requested that they submit some additional feedback on their interview. 
+The purpose of this component is to create a new interview to be assigned to an associate. 
 
 ## Issues
-We need to be able to sort the associates by who needed feedback and who didn't. right now the application is able to search within the list by name/email and place/location. Create a drop down menu that when clicked on true/false, would show those associates respectively. 
+No specific issues at this time. The process went smoothly.
 
 ## Future Iterations
-We were supposed to have visual data and to show that data we were supposed to use ngCharts which is something you need to install in angular using the node package manager. Using this, we needed to create a pie chart that displayed how many associates needed to submit feedback and those who did not. 
+We should implement a date input functionality that's more functional and allows you to choose days ahead of time instead of the current day. 
 
-# Job Description Report Component
+
+
+
+# Interview List For Our Current User Component
 ## Purpose
-The purpose of this component is to retrieve all of the associates who were provided with a job description of what they were going to do after they received an interview. 
+The purpose of this component is to show the interview list for the current user. 
 
 ## Issues
-same issues as listed above. Filter by true/false based on whether they got a job description or not. 
+Issues were minimal since it was built using the Interview List component which also had little issues. 
 
 ## Future Iterations
-We were supposed to have visual data and to show that data we were supposed to use ngCharts which is something you need to install in angular using the node package manager. Using this, we needed to create a pie chart that displayed how many associates needed to submit feedback and those who did not. 
+Same as Interview List.
 
-# Issues For All Three Components 
-We had issues trying to handle null requests from the database. If you look in the HTML files, you'll see an *ngIf statement that kind of handles the null statements and if it is null, it will display N/A and not make the application crash. Ideally I would want it to show false if it was null.
-
-# Future Iterations For All Three Components
-Create a custom pipe that changes the display of the true/false value on the tables to Yes/No values.
 
 
