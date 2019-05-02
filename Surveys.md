@@ -4,7 +4,7 @@ The Survey-Creator Component is utilized to provide an easily navigatable survey
 This is mainly utilized to create custom survey templates.
 
 ## Issues
-This component was complex in some aspects. There is also a vast amount of overloading.
+* This component was complex in some aspects. There is also a vast amount of overloading.
 No current issues with implementation. 
 
 ## Future Iterations
@@ -20,9 +20,9 @@ This component is designed to view all the survey templates.  This will also gen
 the existing templates.
 
 ## Issues
-Whenever you want to regenerate a survey from the template you need to also push the survey question
-conjunction. This is for all survey question conjunctions. Currently, the survey template
-(when the window is minimized), stacks the input text boxes on top of each other, making the formatting look unprofessional.
+* Whenever you want to regenerate a survey from the template you need to also push the survey question
+conjunction. This is for all survey question conjunctions. 
+* Currently, the survey template (when the window is minimized), stacks the input text boxes on top of each other, making the formatting look unprofessional.
 
 ## Future Iterations
 There could be better optimizations to the existing code.
@@ -36,8 +36,8 @@ This component is to show the ready to be assigned surveys. You can assign surve
 or email. This component shows respondents and can also generate graphs based on response data.
 
 ## Issues
-When you assign via different groups there may be duplicate emails.  Avoid duplication on email sending.
-The generation of graphs is a complex nested loop.
+* When you assign via different groups there may be duplicate emails.  Avoid duplication on email sending.
+* The generation of graphs is a complex nested loop.
 
 ## Future Iterations
 Optimize the algorithm for generating groups or changing the model within the database.
@@ -51,8 +51,8 @@ Any survey that has been assigned will be visible within this component. You can
 in this component as well.
 
 ## Issues
-Had to implement new input types for example radio buttons, checkboxes, input text boxes.  Had to have loop
-of answers within a loop of questions. Hard to get back responses.
+* Had to implement new input types for example radio buttons, checkboxes, input text boxes. 
+* Had to have a loop of answers within a loop of questions. Hard to get back responses.
 
 ## Future Iterations
 Optimization of code to generate a response from the client.  Try to utilize Angular survey dependency.
