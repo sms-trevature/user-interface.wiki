@@ -36,3 +36,6 @@ JUnit was used sporadically throughout our business logic. Several methods were 
 
 ## Mockito
 Mockito is a mocking framework that allows us to test our methods. We can split up the data the test returns by blocks of code, lines, methods, and classes. Mockito gives us back a percent of how successful we were so we are able to fine tune exactly where our code breaks and where it is working.
+
+## CodePro Analytix
+This technology is owned by Google. CodePro Analytix is going to be our code coverage plugin in Spring Tool Suite. It will allow us to check how much code throughout the application is being used through testing. Normally code coverage is to be 70%-80%. This means that 70%-80% of our code is being touched by testing.
