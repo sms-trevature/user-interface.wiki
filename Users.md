@@ -15,3 +15,14 @@ The purpose of this component is to be able to login as any user who has already
 
 ## Future Iterations
 The login component should be able to reset a password. As of now a modal pops up and a user is able to input their email but nothing is actually being sent to that email.
+
+#Assosiate Registration 
+##Purpose 
+The purpose of this component is to be able to modify user information when the associate login for the first time. The User must input the same email that their temporary password was sent to. The user can only input their first name, last name, and phone number. 
+
+##Issues
+*The component was not utilized because it is dependent on add associate functionality. Once add associate functionality is fully functional and sends the associate a tempory email then the registration component can be implemented. 
+
+##Future Iteration
+The registration component should be implemented. The component should be a modal that pops up and gives the user the option to opt out of registering their information immediately. 
+
