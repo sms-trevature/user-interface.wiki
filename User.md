@@ -13,8 +13,5 @@ The profile component should have the correct company status i.e. Admin, Staging
 ## Purpose
 The purpose of this component is to be able to login as any user who has already been registered in the system. If a user so happens to forget their password, they are able to click on the reset password button, input their email address, and be sent a new password.
 
-## Issues
-* The reset password feature is not in effect
-
 ## Future Iterations
 The login component should be able to reset a password. As of now a modal pops up and a user is able to input their email but nothing is actually being sent to that email.
