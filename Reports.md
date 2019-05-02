@@ -9,7 +9,7 @@ The purpose of this component is to retrieve all of the associates who received 
 We were supposed to have visual data and to show that data we were supposed to use ngCharts which is something you need to install in angular using the node package manager. Using this, we needed to create a pie chart that displayed how many associates got at least 24 hours of notice before their interview and how many did not. 
 
 ## Technologies 
-you will need to install ngCharts in order to use that functionality in angular.
+You will need to install ngCharts in order to use that functionality in angular.
 
 
 # Feedback Report Component
@@ -27,7 +27,7 @@ We were supposed to have visual data and to show that data we were supposed to u
 The purpose of this component is to retrieve all of the associates who were provided with a job description of what they were going to do after they received an interview. 
 
 ## Issues
-* same issues as listed above. Filter by true/false based on whether they got a job description or not. 
+* Same issues as listed above. Filter by true/false based on whether they got a job description or not. 
 
 ## Future Iterations
 We were supposed to have visual data and to show that data we were supposed to use ngCharts which is something you need to install in angular using the node package manager. Using this, we needed to create a pie chart that displayed how many associates needed to submit feedback and those who did not. 
