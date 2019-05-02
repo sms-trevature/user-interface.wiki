@@ -1,4 +1,4 @@
-#Front End Components
+***Front End Components***
 **Survey Service**                                                            
   Components Used:                                    
   assign-survey                                                         
@@ -29,7 +29,7 @@ profile-info
 jobdesc-report
 sub-man-2-cohort                
 
-#Middle End Services
+***Middle End Services***
   AnswersController                
   EditorController
   HistoryController
