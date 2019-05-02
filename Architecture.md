@@ -1,16 +1,36 @@
 #Front End Components
-**Survey Service**               **Interview Service**               ** User Service**            **Others**
-  Components Used:                 Components Used:                     Components Used:
-  assign-survey                    staging-mgr-feedback                 login                      profile-info
-  survey-creator                   interview-list                       navbar                     jobdesc-report 
-  survey-data                      interview-list-for-cur-user          registration               Reports
-  survey-grid                      new-interview                        profile info               Manage                   
-  survey-list                      associate-feedback-form-component                               mngr-sub-associates
-  survey-respondent                                                                                Sub-man-2-cohort              
+**Survey Service**                                                            
+  Components Used:                                    
+  assign-survey                                                         
+  survey-creator                                                             
+  survey-data                                               
+  survey-grid                                                            
+  survey-list                                                     
+  survey-respondent                                                                                              
   
+**Interview Service**               
+Components Used: 
+staging-mgr-feedback
+interview-list 
+interview-list-for-cur-user
+new-interview 
+associate-feedback-form-component
+
+** User Service**    
+Components Used:
+login
+navbar 
+registration
+profile info
+Reports
+mngr-sub-associates
+Manage  
+profile-info 
+jobdesc-report
+sub-man-2-cohort                
 
 #Middle End Services
-  AnswersController                InterviewController
+  AnswersController                
   EditorController
   HistoryController
   QuestionController
@@ -22,7 +42,7 @@
 
 
    
-*
+*InterviewController
  
 
 
